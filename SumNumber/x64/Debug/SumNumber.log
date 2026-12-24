@@ -1,0 +1,14 @@
+﻿  SumNumber.cpp
+C:\Users\rpk20\OneDrive\Рабочий стол\SumNumber\SumNumber\SumNumber.cpp(16,5): error C4235: использовано нестандартное расширение: ключевое слово "__asm" данной архитектурой не поддерживается
+C:\Users\rpk20\OneDrive\Рабочий стол\SumNumber\SumNumber\SumNumber.cpp(18,9): error C2065: mov: необъявленный идентификатор
+C:\Users\rpk20\OneDrive\Рабочий стол\SumNumber\SumNumber\SumNumber.cpp(18,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "eax"
+C:\Users\rpk20\OneDrive\Рабочий стол\SumNumber\SumNumber\SumNumber.cpp(18,13): error C2065: eax: необъявленный идентификатор
+C:\Users\rpk20\OneDrive\Рабочий стол\SumNumber\SumNumber\SumNumber.cpp(19,9): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "add"
+C:\Users\rpk20\OneDrive\Рабочий стол\SumNumber\SumNumber\SumNumber.cpp(19,9): error C2065: add: необъявленный идентификатор
+C:\Users\rpk20\OneDrive\Рабочий стол\SumNumber\SumNumber\SumNumber.cpp(19,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "eax"
+C:\Users\rpk20\OneDrive\Рабочий стол\SumNumber\SumNumber\SumNumber.cpp(19,13): error C2065: eax: необъявленный идентификатор
+C:\Users\rpk20\OneDrive\Рабочий стол\SumNumber\SumNumber\SumNumber.cpp(20,9): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "mov"
+C:\Users\rpk20\OneDrive\Рабочий стол\SumNumber\SumNumber\SumNumber.cpp(20,9): error C2065: mov: необъявленный идентификатор
+C:\Users\rpk20\OneDrive\Рабочий стол\SumNumber\SumNumber\SumNumber.cpp(20,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "result"
+C:\Users\rpk20\OneDrive\Рабочий стол\SumNumber\SumNumber\SumNumber.cpp(20,21): error C2065: eax: необъявленный идентификатор
+C:\Users\rpk20\OneDrive\Рабочий стол\SumNumber\SumNumber\SumNumber.cpp(22,5): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
